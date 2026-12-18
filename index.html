@@ -1,326 +1,169 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nebula</title>
-    <link rel="shortcut icon" href="Photos/NebulaLogo.png" type="image>
-    <link rel=" stylesheet" href="CSS/normalize.css">
-    <link rel="stylesheet" href="CSS/all.min.css">
-    <link rel="stylesheet" href="CSS/Nebula.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#070912">
+  <meta name="description" content="Discover Nebula, an independent concept library of cinematic space imagery and motion for creative projects.">
+  <meta property="og:title" content="Nebula — Create beyond the ordinary">
+  <meta property="og:description" content="Explore a cinematic collection of space visuals and motion.">
+  <meta property="og:type" content="website">
+  <title>Nebula — Create beyond the ordinary</title>
+  <link rel="icon" href="assets/images/favicon.png" type="image/png">
+  <link rel="preload" as="image" href="assets/images/hero.webp">
+  <link rel="stylesheet" href="css/icons.css">
+  <link rel="stylesheet" href="css/main.css">
+  <script src="js/app.js" defer></script>
 </head>
-
 <body>
-    <!-- start header -->
-    <header>
-        <div class="container">
-            <a href="#" class="logo">
-                <img src="photos/NebulaLogo.png" alt="Nebula Logo">
-            </a>
-            <nav>
-                <i class="fa-solid fa-bars menu"></i>
-                <ul>
-                    <li><a class="active" href="#">Home</a></li>
-                    <li><a href="#">About</a></li>
-                    <li><a href="#">Services</a></li>
-                    <li><a href="#">Portfolio</a></li>
-                    <li><a href="#">Contact</a></li>
-                    <li><a href="#">pricing</a></li>
-                </ul>
-                <div class="form">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                </div>
-            </nav>
-        </div>
-    </header>
-    <!-- end header -->
-
-    <!-- start landing -->
-    <div class="landing">
-        <div class="overlay"></div>
-        <div class="text">
-            <h1>Welcome to <span class="nebulaname">Nebula</span> !</h1> <br />
-            <p>Where galaxies come to life.
-                Discover breathtaking space videos inspired by the beauty of the universe, from glowing nebulae to
-                endless starfields.</p>
-        </div>
-        <i class="fa-solid fa-angle-left"></i>
-        <i class="fa-solid fa-angle-right"></i>
-
-        <ul class="bullets">
-            <li data-color="#ffb400"></li>
-            <li data-color="#00ffcc"></li>
-            <li data-color="#ff0054" class="active"></li>
-            <li data-color="#00a8ff"></li>
-        </ul>
-
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Nebula home">
+        <img src="assets/images/nebula-mark.webp" alt="" width="40" height="40"><span>nebula<span class="brand-dot">.</span></span>
+      </a>
+      <nav class="nav" id="main-nav" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#collection" class="nav-link">Collection</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn desktop-search" type="button" id="header-search" aria-label="Search the collection" title="Search collection"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></button>
+        <button class="icon-btn header-favorites" type="button" id="header-favorites" aria-label="View saved visuals" title="Saved visuals"><i class="fa-regular fa-heart" aria-hidden="true"></i><span class="fav-count" id="fav-count" hidden>0</span></button>
+        <a class="btn btn-primary header-cta" href="#collection">Explore <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+      </div>
     </div>
+  </header>
 
-    </div>
-    <!-- end landing -->
-
-    <!-- start Services -->
-    <div class="services">
-        <div class="container">
-            <div class="main-heading">
-                <h2>Services</h2>
-                <p>"Embark on a journey through the cosmos! Discover stunning images of stars, galaxies, and cosmic
-                    phenomena that captivate the mind, each telling a unique story of the beauty and wonder of space."
-                </p>
-            </div>
-            <div class="services-container">
-                <div class="srv-box">
-                    <i class="fa-solid fa-images"></i>
-                    <div class="text">
-                        <h3>
-                            Space Stock Photography
-                        </h3>
-                        <p>
-                            High-resolution space images featuring planets, galaxies, stars, and cosmic phenomena.
-                            Perfect for websites, advertising, social media, and digital publications.
-                            Clear licensing options for personal and commercial use.
-                        </p>
-                    </div>
-                </div>
-                <div class="srv-box">
-                    <i class="fa-solid fa-film"></i>
-                    <div class="text">
-                        <h3>
-                            Cinematic Space Videos
-                        </h3>
-                        <p>
-                            Stunning cinematic videos of the universe, including animated space scenes and time-lapse
-                            visuals.
-                            Ideal for documentaries, ads, YouTube content, and creative projects.
-                        </p>
-                    </div>
-                </div>
-                <div class="srv-box">
-                    <i class="fa-solid fa-sliders"></i>
-                    <div class="text">
-                        <h3>
-                            Custom Space Content
-                        </h3>
-                        <p>
-                            Tailor-made space visuals created specifically for your vision.
-                            Choose the mood, colors, and perspective to match your brand or project.
-                        </p>
-                    </div>
-                </div>
-                <div class="srv-box">
-                    <i class="fa-solid fa-brain"></i>
-                    <div class="text">
-                        <h3>
-                            Educational & Creative Space Packs
-                        </h3>
-                        <p>
-                            Curated bundles of space images and videos for educational platforms, science channels, and
-                            content creators.
-                            Designed to inspire curiosity and creativity beyond Earth.
-                        </p>
-                    </div>
-                </div>
-            </div>
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="signal-dot"></span> THE COSMOS IS YOUR CANVAS</p>
+          <h1>Create beyond<br>the <span>ordinary.</span></h1>
+          <p class="hero-description">A cinematic collection of planets, nebulae and distant worlds. Discover extraordinary space visuals for your next creative project.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#collection">Explore collection <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <button class="btn btn-ghost btn-lg" type="button" data-open-media="cosmic-motion"><span class="play-icon"><i class="fa-solid fa-play" aria-hidden="true"></i></span> Watch the film</button>
+          </div>
+          <div class="hero-formats"><span><i class="fa-regular fa-image" aria-hidden="true"></i> Space photography</span><span><i class="fa-solid fa-film" aria-hidden="true"></i> Cinematic motion</span></div>
         </div>
-    </div>
-    <!-- end Services -->
+        <div class="hero-caption"><span class="caption-line"></span><div><span>FEATURED VISUAL</span><strong>Blue Horizon</strong></div><button type="button" class="icon-btn" data-open-media="blue-horizon" aria-label="Preview Blue Horizon"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></button></div>
+      </div>
+      <a class="scroll-link" href="#collection" aria-label="Scroll to collection"><i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+    </section>
 
-    <!-- start design -->
-    <div class="design">
-        <div class="image">
-            <img class="planet1" src="Photos/planet1.png" alt="planet1">
-            <img class="planet2" src="Photos/planet2.png" alt="planet2">
+    <section id="collection" class="section collection">
+      <div class="container">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="eyebrow section-eyebrow">THE COLLECTION</p>
+            <h2>Find your next <span class="gradient-text">discovery.</span></h2>
+          </div>
+          <p>From fiery stellar clouds to serene blue worlds, find the perfect atmosphere for your story.</p>
         </div>
-        <div class="text">
-            <h2>Our Design Comes With…</h2>
-            <ul>
-                <li>Planets Gallery</li>
-                <li>Stars & Nebulae Visuals</li>
-                <li>Galaxies Collection</li>
-                <li>Cosmic Phenomena Media</li>
-                <li>High-Quality Space Videos</li>
+        <div class="collection-toolbar">
+          <div class="filters" aria-label="Filter collection">
+            <button class="filter active" data-filter="all" aria-pressed="true" type="button">All media</button>
+            <button class="filter" data-filter="image" aria-pressed="false" type="button">Images</button>
+            <button class="filter" data-filter="video" aria-pressed="false" type="button">Videos</button>
+            <button class="filter" data-filter="nebula" aria-pressed="false" type="button">Nebulae</button>
+            <button class="filter" data-filter="planet" aria-pressed="false" type="button">Planets</button>
+          </div>
+          <div class="collection-tools">
+            <label class="search-box"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input id="media-search" type="search" placeholder="Search the cosmos..." aria-label="Search media" autocomplete="off"></label>
+            <button class="icon-btn saved-filter" id="saved-filter" type="button" aria-pressed="false" aria-label="Only show saved visuals" title="Saved visuals"><i class="fa-regular fa-heart" aria-hidden="true"></i></button>
+          </div>
         </div>
-    </div>
-    <!-- end design -->
+        <div class="results-line"><p id="result-count" aria-live="polite">Explore the collection</p><button class="text-btn" id="clear-filters" type="button" hidden>Clear filters <i class="fa-solid fa-xmark" aria-hidden="true"></i></button></div>
+        <div class="media-grid" id="media-grid"></div>
+        <noscript><div class="noscript-gallery"><img src="assets/images/crimson-veil.webp" alt="A glowing red nebula"><img src="assets/images/electric-cosmos.webp" alt="A blue and purple nebula"><img src="assets/images/blue-horizon.webp" alt="A blue planet against a starfield"><p>Enable JavaScript for interactive browsing and previews.</p></div></noscript>
+        <div class="empty-state" id="empty-state" hidden><i class="fa-solid fa-satellite" aria-hidden="true"></i><h3>No visuals found</h3><p>Try another search or clear the filters to keep exploring.</p><button class="btn btn-outline" id="empty-reset" type="button">Reset collection</button></div>
+        <div class="center gallery-more" id="gallery-more"><button class="btn btn-outline" id="show-more" type="button">View all visuals <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></button></div>
+      </div>
+    </section>
 
-    <!-- start portfolio -->
-    <div class="portfolio">
-        <div class="container">
-            <div class="main-heading">
-                <h2>Portfolio</h2>
-                <p>Discover high-quality images and cinematic videos of the universe, designed for creators, brands, and
-                    digital projects.
-                    Every asset is optimized for professional and commercial use.
-                </p>
-            </div>
-            <ul class="suffle">
-                <li class="active">All</li>
-                <li>Images</li>
-                <li>Videos</li>
-            </ul>
+    <section class="film-section" aria-labelledby="film-title">
+      <div class="container">
+        <div class="film-card">
+          <img src="assets/images/cosmic-motion.webp" alt="" loading="lazy" width="1280" height="720">
+          <div class="film-wash"></div>
+          <div class="film-content">
+            <p class="eyebrow">NEBULA IN MOTION</p>
+            <h2 id="film-title">The universe<br>is never still.</h2>
+            <p>Experience the quiet brilliance of deep space in motion.</p>
+            <button class="btn btn-light" type="button" data-open-media="cosmic-motion"><i class="fa-solid fa-play" aria-hidden="true"></i> Play film</button>
+          </div>
+          <button class="large-play" type="button" data-open-media="cosmic-motion" aria-label="Play cosmic motion film"><i class="fa-solid fa-play" aria-hidden="true"></i></button>
+          <span class="film-duration"><i class="fa-regular fa-clock" aria-hidden="true"></i> 00:15</span>
         </div>
-        <div class="img-container">
-            <div class="box">
-                <img src="Photos/portfolio/portfolio5.jpg" alt="portfolio5">
-                <div class="caption">
-                    <h4>Photo 1</h4>
-                    <p>Majestic</p>
-                </div>
-            </div>
+      </div>
+    </section>
 
-            <div class="box">
-                <img src="Photos/portfolio/portfolio6.jpg" alt="portfolio6">
-                <div class="caption">
-                    <h4>Photo 2</h4>
-                    <p>Majestic</p>
-                </div>
-            </div>
-
-            <div class="box">
-                <img src="Photos/portfolio/portfolio7.jpg" alt="portfolio7">
-                <div class="caption">
-                    <h4>Photo 3</h4>
-                    <p>Majestic</p>
-                </div>
-            </div>
+    <section id="services" class="section services">
+      <div class="container">
+        <div class="section-heading split-heading">
+          <div><p class="eyebrow section-eyebrow">MADE FOR CREATORS</p><h2>Space for every<br><span class="gradient-text">kind of idea.</span></h2></div>
+          <p>Whether you're designing a website, telling a story or building a lesson, Nebula is designed to inspire your next project.</p>
         </div>
-        <!-- end portfolio -->
-
-        <!-- start video -->
-
-        <div class="video">
-            <video autoplay muted loop>
-                <source src="Photos/galaxy stock video...  copyright free galaxy video.mp4" type="video/mp4">
-            </video>
-            <h2>Bring the cosmos closer.</h2>
-            <button>See More</button>
+        <div class="service-grid">
+          <article class="service-card"><div class="service-icon"><i class="fa-regular fa-image" aria-hidden="true"></i></div><h3>Space photography</h3><p>Atmospheric imagery for websites, campaigns, presentations and digital art.</p><a class="arrow-link" href="#collection" data-browse="image">Browse images <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></article>
+          <article class="service-card"><div class="service-icon purple"><i class="fa-solid fa-film" aria-hidden="true"></i></div><h3>Cinematic motion</h3><p>Immersive moving visuals for films, titles, social content and backgrounds.</p><a class="arrow-link" href="#collection" data-browse="video">Browse footage <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></article>
+          <article class="service-card"><div class="service-icon purple"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></div><h3>Custom visuals</h3><p>Have a particular atmosphere, palette or world in mind? Define your creative brief.</p><button type="button" class="arrow-link" data-open-request="Custom visuals">Start a brief <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button></article>
+          <article class="service-card"><div class="service-icon"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></div><h3>Creative packs</h3><p>Curated imagery for learning materials, science storytelling and creative work.</p><a class="arrow-link" href="#pricing">Explore plans <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></article>
         </div>
-        <!-- end video -->
+      </div>
+    </section>
 
-        <!-- start stats -->
-        <div class="stats">
-            <div class="container">
-                <div class="box">
-                    <i class="fa-solid fa-photo-film"></i>
-                    <div class="number">+2,450</div>
-                    <p>Stunning Space Media</p>
-                </div>
-                <div class="box">
-                    <i class="fa-solid fa-user-check"></i>
-                    <div class="number">+1,200</div>
-                    <p>Happy Explorers</p>
-                </div>
-                <div class="box">
-                    <i class="fa-solid fa-arrows-rotate"></i>
-                    <div class="number">+50</div>
-                    <p>New Media Every Week</p>
-                </div>
-                <div class="box">
-                    <i class="fa-solid fa-award"></i>
-                    <div class="number">5</div>
-                    <p>Awards for Stunning Space Photography</p>
-                </div>
-            </div>
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-image"><img src="assets/images/violet-orbit.webp" width="1800" height="1200" loading="lazy" alt="A violet planet surrounded by clouds of pink and purple cosmic dust"></div>
+        <div class="about-copy"><p class="eyebrow section-eyebrow">OUR MISSION</p><h2>Inspired by<br>the <span class="gradient-text">unknown.</span></h2><p>Nebula began with one simple idea: the universe is too beautiful to stay out of reach. We bring the wonder of deep space into the hands of designers, filmmakers, educators and curious minds.</p><p>A little curiosity goes a long way. Make something extraordinary with a universe of inspiration.</p><a class="btn btn-outline" href="#collection">Discover the visuals <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+      </div>
+    </section>
+
+    <section class="section pricing" id="pricing">
+      <div class="container">
+        <div class="section-heading center"><p class="eyebrow section-eyebrow">MEMBERSHIP CONCEPT</p><h2>Choose your <span class="gradient-text">orbit.</span></h2><p>Flexible example plans for every stage of your creative journey.</p></div>
+        <div class="billing-control" aria-label="Billing period"><button type="button" data-billing="monthly" aria-pressed="true" class="active">Monthly</button><button type="button" data-billing="yearly" aria-pressed="false">Yearly <span>Save 20%</span></button></div>
+        <div class="price-grid">
+          <article class="price-card"><h3>Explorer</h3><p>For the endlessly curious.</p><div class="price"><span class="price-value" data-price="0">$0</span><span>/ month</span></div><p class="bill-note" data-bill="0">Always free</p><button class="btn btn-outline plan-btn" type="button" data-plan="Explorer" data-plan-price="0">Choose Explorer</button><ul><li><i class="fa-solid fa-check" aria-hidden="true"></i> Limited image library</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Short video previews</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> 5 image downloads / mo.</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Standard support</li></ul></article>
+          <article class="price-card"><h3>Starter</h3><p>For independent creators.</p><div class="price"><span class="price-value" data-price="7">$7</span><span>/ month</span></div><p class="bill-note" data-bill="7">Billed monthly</p><button class="btn btn-outline plan-btn" type="button" data-plan="Starter" data-plan-price="7">Choose Starter</button><ul><li><i class="fa-solid fa-check" aria-hidden="true"></i> Full image library</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> 1080p video access</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Unlimited image downloads</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Monthly content updates</li></ul></article>
+          <article class="price-card featured"><div class="plan-recommended">RECOMMENDED</div><h3>Pro</h3><p>For ambitious storytelling.</p><div class="price"><span class="price-value" data-price="15">$15</span><span>/ month</span></div><p class="bill-note" data-bill="15">Billed monthly</p><button class="btn btn-primary plan-btn" type="button" data-plan="Pro" data-plan-price="15">Choose Pro</button><ul><li><i class="fa-solid fa-check" aria-hidden="true"></i> Everything in Starter</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> 4K video access</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Exclusive deep space visuals</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Weekly content updates</li></ul></article>
+          <article class="price-card"><h3>Cosmic Elite</h3><p>For studios and teams.</p><div class="price"><span class="price-value" data-price="29">$29</span><span>/ month</span></div><p class="bill-note" data-bill="29">Billed monthly</p><button class="btn btn-outline plan-btn" type="button" data-plan="Cosmic Elite" data-plan-price="29">Choose Elite</button><ul><li><i class="fa-solid fa-check" aria-hidden="true"></i> Everything in Pro</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> 8K video access</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> RAW media files</li><li><i class="fa-solid fa-check" aria-hidden="true"></i> Early release access</li></ul></article>
         </div>
-        <!-- end stats -->
+        <p class="pricing-note">These are illustrative membership plans for the Nebula concept. No payment is collected and listed benefits are not active subscriptions.</p>
+      </div>
+    </section>
 
-        <!-- start pricing -->
-        <div class="pricing">
-            <div class="container">
-                <div class="main-heading">
-                    <h2>pricing</h2>
-                    <p>Access premium space content with flexible plans designed for explorers, creators, and
-                        professionals.
-                    </p>
-                </div>
-                <div class="plans">
-                    <div class="plan">
-                        <div class="head">
-                            <h3>Explorer</h3>
-                            <span>0</span>
-                        </div>
-                        <ul>
-                            <li>Limited access to image library</li>
-                            <li>Short video previews</li>
-                            <li>Download up to 5 images per month</li>
-                            <li>Light advertisements</li>
-                            <li>Standard email support</li>
-                        </ul>
-                        <div class="foot">
-                            <a href="#">Choose Plan</a>
-                        </div>
-                    </div>
-                    <div class="plan">
-                        <div class="head">
-                            <h3>Starter</h3>
-                            <span>7</span>
-                        </div>
-                        <ul>
-                            <li>Full access to image library</li>
-                            <li>1080p video access</li>
-                            <li>Unlimited image downloads</li>
-                            <li>Monthly content updates</li>
-                            <li>Support within 48 hours</li>
-                        </ul>
-                        <div class="foot">
-                            <a href="#">Choose Plan</a>
-                        </div>
-                    </div>
-                    <div class="plan">
-                        <div class="head">
-                            <h3>Pro</h3>
-                            <span>15</span>
-                        </div>
-                        <ul>
-                            <li>Everything in Starter</li>
-                            <li>4K videos</li>
-                            <li>Exclusive deep space content</li>
-                            <li>Commercial usage license</li>
-                            <li>Weekly content updates</li>
-                        </ul>
-                        <div class="foot">
-                            <a href="#">Choose Plan</a>
-                        </div>
-                    </div>
-                    <div class="plan">
-                        <div class="head">
-                            <h3>Cosmic Elite</h3>
-                            <span>29</span>
-                        </div>
-                        <ul>
-                            <li>Everything in Pro</li>
-                            <li>8K video access</li>
-                            <li>RAW media files</li>
-                            <li>Full commercial license</li>
-                            <li>Early access to new releases</li>
-                        </ul>
-                        <div class="foot">
-                            <a href="#">Choose Plan</a>
-                        </div>
-                    </div>
-                </div>
-                <!-- end pricing -->
-</body>
+    <section id="contact" class="contact section">
+      <div class="container contact-panel">
+        <div class="contact-copy"><p class="eyebrow">YOUR NEXT FRONTIER</p><h2>Let's create<br>something <span class="gradient-text">stellar.</span></h2><p>Tell us about the world you want to create.</p><button type="button" data-open-request="Project inquiry" class="btn btn-primary btn-lg">Start a project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button></div>
+        <div class="newsletter"><div class="service-icon"><i class="fa-regular fa-paper-plane" aria-hidden="true"></i></div><h3>Stay in orbit.</h3><p>Save your interest in new visuals and creative inspiration.</p><form id="newsletter-form"><label for="newsletter-email">Email address</label><div class="newsletter-field"><input id="newsletter-email" type="email" placeholder="you@example.com" required autocomplete="email"><button type="submit" class="btn btn-primary" aria-label="Save newsletter interest"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button></div><p class="form-help">Demo only — your interest is stored on this device.</p><p class="form-status" id="newsletter-status" role="status"></p></form></div>
+      </div>
+    </section>
+  </main>
 
-</html>
-
-<!-- start subcribe -->
-
-<div class="subscribe">
+  <footer class="footer">
     <div class="container">
-        <form>
-            <i class="fa-solid fa-envelope"></i>
-            <input type="email" name="mail" placeholder="Enter Your Email">
-            <input type="submit" value="Subscribe">
-        </form>
-        <p>Subscribe to our newsletter to receive the latest news and updates.</p>
+      <div class="footer-main"><div><a class="brand" href="#home" aria-label="Nebula home"><img src="assets/images/nebula-mark.webp" alt="" width="36" height="36"><span>nebula<span class="brand-dot">.</span></span></a><p>Space visuals for the endlessly curious.</p></div><div class="footer-links"><a href="#collection">Collection</a><a href="#services">Services</a><a href="#about">About</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></div><a href="#home" class="icon-btn" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a></div>
+      <div class="footer-bottom"><span>© <span id="year">2026</span> Nebula. Concept website.</span><button id="open-credits" type="button" class="text-btn">Media & usage notes</button></div>
     </div>
-</div>
+  </footer>
 
-<!-- end subcribe -->
+  <dialog id="media-dialog" class="dialog media-dialog" aria-labelledby="preview-title">
+    <div class="dialog-body"><div class="dialog-top"><span class="eyebrow">MEDIA PREVIEW</span><button type="button" class="icon-btn close-dialog" aria-label="Close preview"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button></div><div id="preview-media" class="preview-media"></div><div class="preview-details"><div><p id="preview-category" class="eyebrow section-eyebrow"></p><h2 id="preview-title"></h2><p id="preview-description"></p><p id="preview-meta" class="preview-meta"></p></div><div class="preview-actions"><button type="button" class="btn btn-outline" id="preview-save"><i class="fa-regular fa-heart" aria-hidden="true"></i> Save visual</button><button type="button" class="btn btn-primary" id="preview-next">Next visual <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button></div></div><p class="usage-note">Preview material from the original Nebula project. Confirm the source rights before reuse.</p></div>
+  </dialog>
+  <dialog id="request-dialog" class="dialog request-dialog" aria-labelledby="request-title">
+    <div class="dialog-body"><div class="dialog-top"><span class="eyebrow">NEBULA</span><button class="icon-btn close-dialog" type="button" aria-label="Close form"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button></div><h2 id="request-title">Start a project</h2><p id="request-description"></p><form id="request-form"><label for="request-name">Your name</label><input id="request-name" required autocomplete="name" placeholder="Your name" maxlength="100"><label for="request-email">Email address</label><input type="email" id="request-email" required autocomplete="email" placeholder="you@example.com"><div id="brief-field"><label for="request-brief">Project details</label><textarea id="request-brief" placeholder="What are you creating?" rows="4" maxlength="2000"></textarea></div><p class="form-help">This is a frontend concept. Details stay on your device, not on a server.</p><button class="btn btn-primary btn-lg" type="submit" id="request-submit">Save brief <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button><p class="form-status" id="request-status" role="status"></p><div class="draft-tools" id="draft-tools" hidden><button type="button" class="btn btn-outline" id="download-request"><i class="fa-solid fa-download" aria-hidden="true"></i> Export saved details</button></div></form></div>
+  </dialog>
+  <dialog id="credits-dialog" class="dialog request-dialog" aria-labelledby="credits-title"><div class="dialog-body"><div class="dialog-top"><span class="eyebrow">NEBULA</span><button class="icon-btn close-dialog" type="button" aria-label="Close usage notes"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button></div><h2 id="credits-title">Media & usage</h2><p>This concept uses images, the logo and video supplied in the original Nebula project. Media previews are for demonstration; their original source licenses have not been verified.</p><p>Before publicly distributing or selling media, confirm the relevant permissions. Fonts: DM Sans and Space Grotesk (SIL Open Font License). Icons: Font Awesome Free, supplied with the original project.</p><p>Saved visuals and demo form records are stored locally in your browser. No payment or messages are sent.</p><button type="button" class="btn btn-outline" id="clear-local-data">Clear my local data</button><p class="form-status" id="data-status" role="status"></p></div></dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>
